@@ -1,0 +1,30 @@
+[
+  {
+    "ticker": "SPY",
+    "name": "미국 주식",
+    "description": "미국 대표 대형주 500개 지수 (S&P 500). 배당이 반영된 주가.",
+    "currency": "USD",
+    "color": "#e8c547"
+  },
+  {
+    "ticker": "KOSPI200",
+    "name": "한국 주식",
+    "description": "한국 대표 대형주 200개 지수 (KOSPI 200). 배당이 반영된 주가.",
+    "currency": "KRW",
+    "color": "#5ac8fa"
+  },
+  {
+    "ticker": "VFITX",
+    "name": "미국 중기 국채",
+    "description": "미국 중기 만기 국채 펀드 (평균 만기 약 5.5년).",
+    "currency": "USD",
+    "color": "#a78bfa"
+  },
+  {
+    "ticker": "XAU",
+    "name": "금",
+    "description": "금 자체의 시세 (실물 거래 가격).",
+    "currency": "USD",
+    "color": "#d4af37"
+  }
+]
