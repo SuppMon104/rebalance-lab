@@ -3,6 +3,8 @@
 포트폴리오 리밸런싱 전략을 다양하게 실험·비교할 수 있는 정적 웹앱.
 서버 없이 `index.html` 하나 + `data/` CSV 만으로 동작하므로 GitHub Pages 무료 호스팅도 가능하다.
 
+🌐 **데모: https://suppmon104.github.io/rebalance-lab/**
+
 ## 폴더 구조
 
 ```
